@@ -1,0 +1,9 @@
+[project]
+name = "map-scrapper"
+version = "0.1.0"
+description = "tkinter + Playwright Google Maps business scraper (search, detail pages, CSV export)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "playwright>=1.61.0",
+]
